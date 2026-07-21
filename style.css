@@ -1,0 +1,334 @@
+@font-face{
+    font-family: "Myfont";
+    src: url("./fonts/DM_Sans/DMSans-VariableFont_opsz\,wght.ttf")format(".ttf");
+    font-weight: lighter;
+    font-style: normal;
+}
+body{
+    padding: 20px 200px;
+    background-color: black;
+    font-family: "Myfont",Arial,sans-serif;
+}
+.mia{
+    width: 100%;
+    height: 650px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 40px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    overflow: hidden;
+}
+h1{
+    color: rgb(1, 52, 15);
+}
+.main{
+    flex-basis: 40%;
+    width: 100%;
+    height: 650px;
+    /* background-color: aqua; */
+    border-radius: 30px;
+    padding: 10px;
+}
+.page:hover{
+    color: rgb(1, 52, 15);
+    cursor: pointer;
+}
+.chat{
+    flex-basis: 60%;
+    width: 100%;
+    height: 650px;
+    background-color: rgb(248, 224, 224);
+    border-radius: 30px;
+}
+.fa-solid{
+    color: brown;
+    font-size: 40px;
+}
+.fa-regular{
+    color: brown;
+    font-size: 30px;
+}
+.fa-regular.fa-circle{
+    margin-left: 200px;
+}
+.fa-solid.fa-ellipsis{
+    position: absolute;
+    color: brown;
+    font-size: 10px;
+}
+.fa-solid.fa-message{
+    font-size: 20px;
+    color: rgb(248, 224, 224);
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: solid brown;
+    border-radius: 5px;
+    gap: 5px;
+}
+.logo{
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 40px;
+}
+.fa-solid.fa-ellipsis.vertical{
+    position: relative;
+    transform: rotate(90deg);
+    font-size: 20px;
+}
+.fa-solid.fa-ellipsis.vertical:hover{
+    color: rgb(1, 52, 15);
+}
+image{
+    width: 5px;
+    height: 5px;
+}
+.person{
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    padding-left: 10px;
+    margin-top: 5px;
+    padding: 5px;
+}
+.person:hover{
+    background-color: rgb(248, 224, 224);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.person.active{
+    background-color: rgb(248, 224, 224);
+    border-radius: 10px;
+}
+.logoperson{
+    width: 40px;
+    height: 40px;
+    overflow: hidden;
+    border-radius: 30px;
+}
+.text{
+    margin-top: -20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    text-align: center;
+}
+.delivered{
+    width: 7px;
+    height: 7px;
+    background-color: brown;
+    border-radius: 20px;
+}
+.sent{
+    width: 4px;
+    height: 4px;
+    /* background-color: brown; */
+    border-radius: 20px;
+    border-width: 1px;
+    border: solid brown;
+}
+h3{
+    margin-top: 0px;
+}
+.lastseen{
+    font-size: 10px;
+}
+.topchat{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: solid rgb(1, 52, 15);
+    border-radius: 5px;
+    gap: 5px;
+    padding: 10px;
+}
+.logochat{
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 40px;
+    overflow: hidden;
+}
+.logochat:hover{
+    border: 2px solid brown;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+.name1chat{
+    margin-top: -20px;
+}
+.name1chat:hover{
+    cursor: pointer;
+}
+.chaticon{
+    font-size: 20px;
+}
+.chaticons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.fa-solid.fa-video.page.chaticon{
+    margin-left: 350px;
+}
+.recieved{
+    /* position: absolute; */
+    width: 400px;
+    background-color: brown;
+    margin-left: 10px;
+    color: white;
+    padding: 10px;
+    border-radius: 0px 10px 10px 10px;
+}
+.recievedaudio{
+    /* position: absolute; */
+    width: 150px;
+    background-color: brown;
+    margin-left: 10px;
+    color: white;
+    padding: 10px;
+    border-radius: 0px 10px 10px 10px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.recievedvideo{
+    /* position: absolute; */
+    width: 80px;
+    background-color: brown;
+    margin-left: 10px;
+    margin-top: 15px;
+    color: white;
+    padding: 0 10px 0 10px;
+    border-radius: 0px 10px 10px 10px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.chattext{
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+.audio{
+    color: white;
+    width: 100px;
+    height: 40px;
+}
+.sentcall{
+    /* position: absolute; */
+    width: 100px;
+    background-color: rgb(1, 52, 15);
+    margin-left: 540px;
+    color: white;
+    padding: 0 2px 0 2px;
+    margin-top: 15px;
+    border-radius: 10px 10px 0px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 5px;
+}
+.calltime{
+    margin-right: 10px;
+}
+.sentpicture{
+    /* position: absolute; */
+    width: 150px;
+    background-color: rgb(1, 52, 15);
+    margin-left: 490px;
+    color: white;
+    padding: 2px 2px 1px 2px;
+    margin-top: 15px;
+    border-radius: 10px 10px 0px 10px;
+    /* display: flex; */
+    align-items: center;
+    justify-content: right;
+    gap: 5px;
+}
+.picture{
+    width: 100%;
+    /* height: 150px; */
+    border-radius: 15px;
+}
+.picturetext{
+    margin-top: 5px;
+    margin-left: 50px;
+}
+.senttext{
+    /* position: absolute; */
+    width: 270px;
+    background-color: rgb(1, 52, 15);
+    margin-left: 355px;
+    color: white;
+    padding: 10px;
+    border-radius: 10px 10px 0px 10px;
+    text-align: right;
+}
+.buttom{
+    justify-self: center;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+input{
+    width: 450px;
+    height: 40px; 
+    background-color: brown;
+    color: white;
+    padding-left: 20px;
+    border-radius: 20px;
+}
+input:focus{
+    background-color: rgb(1, 52, 15);
+}
+.iconbuttom{
+    background-color: brown;
+    font-size: 20px;
+    padding: 13px 10px 13px 10px;
+    height: 20px;
+    border-radius: 50px;
+    color: white;
+}
+.iconbuttom:hover{
+    background-color: rgb(1, 52, 15);
+}
+.sendicon{
+    width: 100px;
+    position: absolute;
+    margin-left: 390px;
+}
+.sendicon:hover{
+    cursor: pointer;
+}
+.deliveredtext{
+    width: 7px;
+    height: 7px;
+    margin-top: -14px;
+    margin-left: 637px;
+    background-color: rgb(1, 52, 15);
+    border-radius: 20px;
+}
